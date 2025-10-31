@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Soma</title>
+</head>
+<body>
+    <h1> Soma de dois números</h1>
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <button onclick="somar()"><strong>Calcular</strong></button>
+    <p>A soma dos valores é: <span id='resultado'></span></p>
+
+<script>
+
+function somar() {
+    const input1 = parseFloat(document.getElementById('num1').value);
+    const input2 = parseFloat(document.getElementById('num2').value);
+    const soma = input1 + input2;
+
+    const elementoResultado = document.getElementById('resultado');
+
+    if (isNaN(soma)) {
+        elementoResultado.textContent = '';
+    } else {
+        elementoResultado.textContent = soma;
+    }
+    
+}
+</script>
+<style>
+    input {background-color:azure;}
+    button {background-color: green;}
+    p {font-style: italic;}
+</style>
+
+</body>
+</html>

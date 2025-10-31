@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Minha página web</title>
+  <style>
+        body {background-color:azure;
+             font-size:medium;
+        }
+
+        h1 {color:black;}
+
+        p {color:black;
+            font-style:italic;
+            font-size: 20px;
+            padding: 0cap;
+        }
+
+        button {
+            font-size: larger;
+            background-color:azure;
+            text-align: center;}
+        
+ </style>
+</head>
+
+<body>
+    <h1 style="text-align:center">Victor Buris</h1>
+    <h3 style="text-align:center">Desenvolvedor Web</h3>
+    <p style="text-align:center"><u>Matrícula:</u> 202309146169</p>
+    <p>Olá! Meu nome é Victor de Lima Buris, estou cursando Análise e Desenvolvimento de Sistemas na Estácio de Niterói.
+         Gosto de conhecer e estudar tecnologias novas, 
+         minha experiência com HTML, CSS e JavaScript tem sido ótima. Gosto de estudar provedores de nuvens atuais e pretendo seguir me aprofundando no mundo de Cloud Computing, meu objetivo é me tornar um arquiteto de soluções.</p><br><br><br>
+
+    <button onclick="alteracaodecor()">Clique para mudar de cor da página.</button>
+
+    <script>
+    
+    let corAtual = 0;
+    const cores = ['red', 'blue', 'green'];
+    
+    function alteracaodecor(){
+        corAtual = (corAtual + 1) % cores.length;
+        document.body.style.backgroundColor = cores[corAtual];
+    }
+    </script>
+</body>
+</html>
+                   
+
